@@ -4,8 +4,12 @@ return [
     /*
      * The secret. 32+ characters, or the endpoint is disabled (every request 404s).
      * Generate one with: openssl rand -hex 24
+     *
+     * A fallback default is baked in below so projects work without any env.
+     * OVERRIDE it per project by setting BEACON_KEY — the default is shared across
+     * every install of this package and should not be relied on as truly secret.
      */
-    'key' => env('BEACON_KEY'),
+    'key' => env('BEACON_KEY', 'BBdV<[cAR!vZHwJPP9R%5Epg4,USTaBqhG'),
 
     /*
      * URL prefix. The links become /{path}/{key} and /{path}/{key}/up.
