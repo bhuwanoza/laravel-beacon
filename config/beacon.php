@@ -9,7 +9,7 @@ return [
      * OVERRIDE it per project by setting BEACON_KEY — the default is shared across
      * every install of this package and should not be relied on as truly secret.
      */
-    'key' => env('BEACON_KEY', 'BBdV<[cAR!vZHwJPP9R%5Epg4,USTaBqhG'),
+    'key' => env('BEACON_KEY', 'c4e8d8165016640b951e583b9224d4675008a76bd82e7bc4'),
 
     /*
      * URL prefix. The links become /{path}/{key} and /{path}/{key}/up.
